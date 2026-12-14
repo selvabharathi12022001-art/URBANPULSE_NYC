@@ -1,0 +1,44 @@
+Column Name,Data Type,Description,Non Null Count,Missing Count,Missing Percentage,Unique Values,Sample Value
+unique_key,int64,Unique service request ID,100000,0,0.0,100000,42282670
+created_date,str,Request creation date and time,100000,0,0.0,84462,2025-10-31 09:28:03
+closed_date,str,Request closure date and time,99317,683,0.68,56433,2025-10-31 09:28:03
+agency,str,Responsible agency code,100000,0,0.0,14,DOB
+agency_name,str,Full name of responsible agency,100000,0,0.0,14,Department of Buildings
+complaint_type,str,Main complaint category,100000,0,0.0,154,Construction Safety Enforcement
+descriptor,str,Detailed complaint description,98563,1437,1.44,628,CSC - Monitoring Tracking
+location_type,str,Type of incident location,90338,9662,9.66,87,Residential Building
+incident_zip,float64,Incident ZIP code,99469,531,0.53,215,10014.0
+incident_address,str,Address of the incident,97675,2325,2.33,36349,487 HUDSON STREET
+street_name,str,Street name,97675,2325,2.33,4587,HUDSON STREET
+city,str,City of the incident,97688,2312,2.31,51,NEW YORK
+status,str,Recorded service request status,100000,0,0.0,7,CLOSED
+due_date,str,Expected completion date,332,99668,99.67,197,2025-02-01 02:03:45
+resolution_description,str,Recorded resolution details,99289,711,0.71,417,"The Department of Buildings reviewed this complaint and closed it. If the problem still exists, please call 311 and file a new complaint. If you are outside of New York City, please call (212) NEW-YORK (212-639-9675)."
+resolution_action_updated_date,str,Resolution update timestamp,99841,159,0.16,44685,2025-10-31 00:00:00
+community_board,str,Community board identifier,100000,0,0.0,76,02 MANHATTAN
+borough,str,NYC borough,100000,0,0.0,6,MANHATTAN
+x_coordinate_state_plane,float64,State plane X coordinate,99255,745,0.74,28835,982449.0
+y_coordinate_state_plane,float64,State plane Y coordinate,99255,745,0.74,31832,206154.0
+open_data_channel_type,str,Request submission channel,100000,0,0.0,5,UNKNOWN
+park_facility_name,str,Park facility name,99955,45,0.04,93,Unspecified
+park_borough,str,Borough of park facility,100000,0,0.0,6,MANHATTAN
+latitude,float64,Geographic latitude,99255,745,0.74,37848,40.73252159248742
+longitude,float64,Geographic longitude,99255,745,0.74,37848,-74.00649839010525
+invalid_created_date,bool,Review feature definition in cleaning script,100000,0,0.0,1,False
+invalid_closed_date,bool,Review feature definition in cleaning script,100000,0,0.0,1,False
+invalid_due_date,bool,Review feature definition in cleaning script,100000,0,0.0,1,False
+invalid_resolution_action_updated_date,bool,Review feature definition in cleaning script,100000,0,0.0,1,False
+invalid_latitude,bool,Review feature definition in cleaning script,100000,0,0.0,1,False
+invalid_longitude,bool,Review feature definition in cleaning script,100000,0,0.0,1,False
+invalid_x_coordinate_state_plane,bool,Review feature definition in cleaning script,100000,0,0.0,1,False
+invalid_y_coordinate_state_plane,bool,Review feature definition in cleaning script,100000,0,0.0,1,False
+invalid_coordinates,bool,Review feature definition in cleaning script,100000,0,0.0,1,False
+usable_coordinates,bool,Usable geographic coordinate indicator,100000,0,0.0,2,True
+is_closed,int64,Recorded closure indicator,100000,0,0.0,2,1
+resolution_hours,float64,Resolution duration in hours,99313,687,0.69,63340,0.0
+invalid_resolution,bool,Review feature definition in cleaning script,100000,0,0.0,2,False
+created_year,int64,Review feature definition in cleaning script,100000,0,0.0,1,2025
+created_month,str,Month of request creation,100000,0,0.0,2,2025-10
+created_weekday,str,Weekday of request creation,100000,0,0.0,7,Friday
+created_hour,int64,Hour of request creation,100000,0,0.0,24,9
+over_72_hours,float64,Review feature definition in cleaning script,99313,687,0.69,2,0.0

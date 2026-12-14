@@ -1,0 +1,10 @@
+.env
+venv/
+__pycache__/
+*.pyc
+.streamlit/secrets.toml
+data/nyc_311_raw.csv
+data/nyc_311_cleaned.csv
+data/nyc_311_checkpoint.csv
+data/nyc_311_sample.csv
+outputs/resolution_outliers.csv

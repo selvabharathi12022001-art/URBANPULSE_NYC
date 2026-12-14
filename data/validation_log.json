@@ -1,0 +1,13 @@
+{
+    "raw_records": 100000,
+    "cleaned_records": 100000,
+    "missing_ids_removed": 0,
+    "duplicate_ids_removed": 0,
+    "invalid_resolution_count": 4,
+    "invalid_coordinates_count": 0,
+    "recorded_closed_requests": 99317,
+    "open_requests": 683,
+    "valid_resolution_records": 99313,
+    "created_date_min": "2025-01-01 00:00:12",
+    "created_date_max": "2025-10-31 20:44:36"
+}

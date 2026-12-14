@@ -1,0 +1,10 @@
+{
+    "database": "urban_pulse_db",
+    "table": "nyc_311_requests",
+    "csv_records": 100000,
+    "mysql_records": 100000,
+    "unique_ids": 100000,
+    "duplicate_ids": 0,
+    "total_columns": 43,
+    "validation_status": "SUCCESS"
+}
